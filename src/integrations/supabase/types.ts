@@ -19,6 +19,7 @@ export type Database = {
           created_at: string
           email: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -35,6 +36,7 @@ export type Database = {
           created_at: string
           id: number
         }
+        ComputedFields: never
         Insert: {
           client_key: string
           created_at?: string
@@ -53,6 +55,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           slug: string
           status?: string
@@ -83,6 +86,7 @@ export type Database = {
           status: string
           topic: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_note?: string | null
           budget?: string | null
@@ -140,6 +144,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           availability?: string
           code?: string | null
@@ -189,6 +194,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
